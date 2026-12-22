@@ -67,11 +67,11 @@
         },
         {
           "day": "Friday",
-          "hours": "By Appointment Only",
+          "hours": "8:00 am – 5:00 pm*",
           "note": ""
         }
       ],
-      "officeHoursNote": ""
+      "officeHoursNote": "*Closed for lunch 12:00 pm – 1:00 pm"
     }
   ],
   "modals": [],

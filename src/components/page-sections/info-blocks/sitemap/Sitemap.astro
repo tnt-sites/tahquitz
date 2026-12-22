@@ -65,6 +65,8 @@ const landingPages = await getCollection("landing-pages");
 const blogPosts = await getCollection("blog");
 
 pages.forEach((page: CollectionEntry<"pages">) => {
+  // Special Offers is hidden for now (see src/pages/[...slug].astro)
+  if (page.id === "promotions") return;
   const rawSlug = page.id.replace(/index$/, "");
   const fallbackTitle = rawSlug.length === 0 ? "Home" : toTitleCase(rawSlug.split("/").pop() || "");
   routeTitleMap.set(

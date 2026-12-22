@@ -275,11 +275,6 @@
           "name": "In-House Membership Plan",
           "path": "/for-patients/membership-plan/",
           "children": []
-        },
-        {
-          "name": "Special Offers",
-          "path": "/promotions/",
-          "children": []
         }
       ]
     },

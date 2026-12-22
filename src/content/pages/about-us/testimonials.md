@@ -56,10 +56,46 @@ pageSections:
     buttonSections:
       - _component: building-blocks/core-elements/button
         text: "Share Feedback with the CEO"
-        link: "mailto:drdev@mypalmspringsdentist.com"
+        link: "#feedback-form"
         variant: primary
         size: md
         borderRadius: none
+        uppercase: true
+  - _component: page-sections/forms/appointment-form
+    id: feedback-form
+    heading: "Share Your Feedback"
+    subtext: ""
+    formAction: "https://tnt-adder.herokuapp.com/submit/78dc1827-7994-485c-9255-a0510dcc8663"
+    formBlocks:
+      - _component: building-blocks/forms/input
+        label: "Name"
+        name: "name"
+        type: "text"
+        placeholder: "Name"
+        required: true
+      - _component: building-blocks/forms/input
+        label: "Email"
+        name: "email"
+        type: "email"
+        placeholder: "Email"
+        required: true
+      - _component: building-blocks/forms/input
+        label: "Phone"
+        name: "phone"
+        type: "tel"
+        placeholder: "Phone"
+        required: false
+      - _component: building-blocks/forms/textarea
+        label: "Your Feedback"
+        name: "comments"
+        placeholder: "Tell Dr. Dev about your experience."
+        required: true
+      - _component: building-blocks/forms/hidden
+        name: "_subject"
+        value: "feedback with the ceo"
+      - _component: building-blocks/forms/submit
+        text: "Send"
+        borderRadius: "none"
         uppercase: true
   - _component: page-sections/ctas/more-to-explore
     heading: More to Explore

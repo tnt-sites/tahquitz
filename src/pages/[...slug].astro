@@ -14,7 +14,8 @@ export async function getStaticPaths() {
   return pages
     .filter((page) => {
       const slug = page.id.replace(/index$/, "");
-      return slug !== "blog";
+      // "promotions" (Special Offers) is hidden for now: remove it here to bring the page back
+      return slug !== "blog" && slug !== "promotions";
     })
     .map((page) => {
       const slug = page.id.replace(/index$/, "");

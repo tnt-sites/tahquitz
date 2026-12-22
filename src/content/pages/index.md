@@ -41,8 +41,8 @@ pageSections:
       health and wellness. We offer a comprehensive menu of services to restore
       and maintain the natural beauty of your smile, all in a comfortable, caring
       environment.
-    imageSource: /src/assets/images/home/team.webp
-    imageAlt: Dr. Dev and the Tahquitz Dental Group team outside the Palm Springs office
+    imageSource: /src/assets/images/home/office.webp
+    imageAlt: Tahquitz Dental Group sign outside the Palm Springs office
     imageLeft: false
     buttonSections:
       - _component: building-blocks/core-elements/button
